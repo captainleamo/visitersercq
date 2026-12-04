@@ -1,3 +1,17 @@
-{"name":"visitersercq","type":"module","private":true,
-"scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview"},
-"dependencies":{"astro":"^5","@astrojs/sitemap":"^3"}}
+{
+  "name": "sercq-visiter",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "images": "node scripts/fetch-images.mjs",
+    "dev": "node scripts/fetch-images.mjs && astro dev",
+    "start": "astro dev",
+    "build": "node scripts/fetch-images.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^5.18.2"
+  }
+}
