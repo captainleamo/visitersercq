@@ -13,3 +13,10 @@ Once they're in `public/images/` you can delete the script if you like.
 
 ## Accueil link
 Top-left logo + "Accueil" → `https://www.simplysark.co.uk/fr/` (see `src/components/Header.astro`).
+
+
+## Images used on the French pages
+The expanded French sections include image links hosted on SimplySark
+(`https://www.simplysark.co.uk/`) alongside the local image files in `public/`.
+The SimplySark-hosted images are referenced directly, so they remain credited to
+and served by the original website.
